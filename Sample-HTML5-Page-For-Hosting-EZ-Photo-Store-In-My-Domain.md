@@ -1,6 +1,6 @@
 If you would like to host EZ Photo Store in your own domain, it's simple!  You can use this template to get started. 
 
-Notice there is an iFrame and Script section which need to be included into your template.  Try this blank example:
+Notice there is an **iFrame** and **Script** section which need to be included into your template.  Try this blank example on your server:
 
 ```
 <!DOCTYPE html>
