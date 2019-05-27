@@ -2,7 +2,8 @@ If you would like to host EZ Photo Store in your own domain, it's simple!  You c
 
 Notice there is an iFrame and Script section which need to be included into your template.  Try this blank example:
 
-`<!DOCTYPE html>
+```
+<!DOCTYPE html>
 <html>
 <head>
     <meta charset="utf-8">
@@ -36,4 +37,4 @@ Notice there is an iFrame and Script section which need to be included into your
 </div>
 </body>
 </html>
-`
+```
